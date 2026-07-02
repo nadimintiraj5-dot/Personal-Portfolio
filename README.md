@@ -29,4 +29,4 @@ This project is a multi-page personal portfolio website developed using semantic
 - Proper form labels
 
 ## Author
-Your Name
+N PUSHPARAJ
